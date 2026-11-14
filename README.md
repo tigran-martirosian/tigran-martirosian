@@ -7,7 +7,7 @@ Software developer in the New York and New Jersey area. I build Python and TypeS
 ### Projects
 
 - [cited-research-assistant](https://github.com/tigran-martirosian/cited-research-assistant): answers questions from my document library, cites the exact passage behind each claim and flags any quote or number the passages don't back up. Python, FastAPI, React.
-- [ai-coding-setup](https://github.com/tigran-martirosian/ai-coding-setup): the Claude Code setup I do my development in. A planner splits big jobs into steps, cheaper models do them, one reviewer checks the result, and hooks send back anything the agent claimed but didn't do. JavaScript, TypeScript, Node.js.
+- [ai-coding-setup](https://github.com/tigran-martirosian/ai-coding-setup): the Claude Code pipeline I develop all my projects with: a reviewed plan, tested steps, an independent code review and clean commits, and checks that send back anything the agent claimed but didn't do. JavaScript, TypeScript, Node.js.
 - [farmfind](https://github.com/tigran-martirosian/farmfind): reads products from five farm web shops and works out the cheapest way to buy a shopping list, pickup or delivery. A chat takes the order in plain words. Python, FastAPI, React.
 - [remotion-video-pipeline](https://github.com/tigran-martirosian/remotion-video-pipeline): renders short vertical explainer videos from a config of scenes, with automated layout checks. React, Remotion.
 - [farm-availability-bot](https://github.com/tigran-martirosian/farm-availability-bot): a Telegram bot that alerted users when farm products they watched came back in stock. It ran for about a year. Python.
