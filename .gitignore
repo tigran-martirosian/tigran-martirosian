@@ -1,8 +1,7 @@
-# Secret files (ship-check init)
+# Secret files
 .env
 .env.*
 !.env.example
 .dev.vars
 *.pem
 *.key
-.claude/settings.local.json
