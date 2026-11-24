@@ -18,6 +18,6 @@ Software engineer in the New York and New Jersey area, building AI agents and au
 **Languages:** Python, TypeScript, JavaScript, SQL, HTML/CSS<br>
 **Backend, web and data:** FastAPI, React, Node.js, REST APIs, eBay & Google Sheets APIs, Cloudflare Workers<br>
 **Testing and automation:** Playwright, pytest, GitHub Actions (CI/CD), Git<br>
-**AI:** Claude & Gemini APIs, Claude Agent SDK (tool calling), Claude Code, RAG, AI agents, agent harnesses
+**AI:** Claude (API, Agent SDK, Code), Gemini API, tool calling, RAG, multi-agent harnesses
 
 [LinkedIn](https://www.linkedin.com/in/tigranmartirosian) · [martirosian.tigr@gmail.com](mailto:martirosian.tigr@gmail.com)
