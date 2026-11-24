@@ -1,17 +1,17 @@
 ### Tigran Martirosian
 
-Software engineer in the New York and New Jersey area, building AI agents and automation in Python and TypeScript. Open to full-time, part-time and contract work.
+Software engineer in New York and New Jersey. I build AI agents and automation in Python and TypeScript, and I'm open to full-time, part-time and contract work.
 
-**Now:** on contract, automating the daily operations of a large eBay clothing business: listings, AI product photos and a nightly sync with the client's sheet.
+Right now I'm on contract, automating the day-to-day running of a large eBay clothing business.
 
 ### Projects
 
-- [ai-coding-setup](https://github.com/tigran-martirosian/ai-coding-setup): a multi-agent coding harness that plans, builds, reviews, tests and releases software end to end. TypeScript, Node.js.
-- [cited-research-assistant](https://github.com/tigran-martirosian/cited-research-assistant): a RAG pipeline that cites the exact passage behind every claim and flags what the sources don't support. Python, FastAPI, React.
-- [farmfind](https://github.com/tigran-martirosian/farmfind): finds the cheapest way to buy a shopping list across five farm shops, with an AI chat that can't make up prices. Python, FastAPI, React.
-- [remotion-video-pipeline](https://github.com/tigran-martirosian/remotion-video-pipeline): renders short explainer videos from a list of scenes. React, Remotion.
-- [farm-availability-bot](https://github.com/tigran-martirosian/farm-availability-bot): a Telegram bot that alerted users when farm products came back in stock, for about a year. Python.
-- [poe-map-pack-size](https://github.com/tigran-martirosian/poe-map-pack-size): a hotkey tool for the game Path of Exile, used by about 100 players. Python.
+- [ai-coding-setup](https://github.com/tigran-martirosian/ai-coding-setup): the multi-agent harness I build my software with.
+- [cited-research-assistant](https://github.com/tigran-martirosian/cited-research-assistant): a RAG assistant that cites its sources and flags what they don't support.
+- [farmfind](https://github.com/tigran-martirosian/farmfind): finds the cheapest way to buy a shopping list across five farm shops.
+- [farm-availability-bot](https://github.com/tigran-martirosian/farm-availability-bot): Telegram alerts when farm products come back in stock.
+- [remotion-video-pipeline](https://github.com/tigran-martirosian/remotion-video-pipeline): turns a list of scenes into an explainer video.
+- [poe-map-pack-size](https://github.com/tigran-martirosian/poe-map-pack-size): a Path of Exile tool used by about 100 players.
 
 ### Stack
 
