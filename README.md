@@ -1,23 +1,13 @@
 ### Tigran Martirosian
 
-Software engineer in New York and New Jersey. I build AI agents and automation in Python and TypeScript, and I'm open to full-time, part-time and contract work.
+Independent software and defensive security engineer in New York and New Jersey.
 
-Right now I'm on contract, automating the day-to-day running of a large eBay clothing business.
+I build [Stratus](https://github.com/tigran-martirosian/stratus), a local-first control plane for coding agents (private beta), and [Cirrus](https://github.com/tigran-martirosian/cirrus), an open-source offline web security auditor and fail-closed verification boundary for AI agents.
 
-### Projects
+### Repositories
 
-- [ai-coding-setup](https://github.com/tigran-martirosian/ai-coding-setup): the multi-agent harness I build my software with.
-- [cited-research-assistant](https://github.com/tigran-martirosian/cited-research-assistant): a RAG assistant that cites its sources and flags what they don't support.
-- [farmfind](https://github.com/tigran-martirosian/farmfind): finds the cheapest way to buy a shopping list across five farm shops.
-- [farm-availability-bot](https://github.com/tigran-martirosian/farm-availability-bot): Telegram alerts when farm products come back in stock.
-- [remotion-video-pipeline](https://github.com/tigran-martirosian/remotion-video-pipeline): turns a list of scenes into an explainer video.
-- [poe-map-pack-size](https://github.com/tigran-martirosian/poe-map-pack-size): a Path of Exile tool used by about 100 players.
-
-### Stack
-
-**Languages:** Python, TypeScript, JavaScript, SQL, HTML/CSS<br>
-**Backend, web and data:** FastAPI, React, Node.js, REST APIs, eBay & Google Sheets APIs, Cloudflare Workers<br>
-**Testing and automation:** Playwright, pytest, GitHub Actions (CI/CD), Git<br>
-**AI:** Claude (API, Agent SDK, Code), Gemini API, tool calling, RAG, multi-agent harnesses
+- [**stratus**](https://github.com/tigran-martirosian/stratus) — Local-first orchestration and verification control plane for coding agents (docs, architecture, and upcoming beta releases).
+- [**cirrus**](https://github.com/tigran-martirosian/cirrus) — Zero-dependency Python CLI and MCP server for offline script-integrity, tag-manager, CSP, and `$0`-moved pre-commit audits.
+- [**cited-research-assistant**](https://github.com/tigran-martirosian/cited-research-assistant) — Document Q&A pipeline that cites exact source passages and verifies quotes and numbers in plain Python.
 
 [LinkedIn](https://www.linkedin.com/in/tigranmartirosian) · [martirosian.tigr@gmail.com](mailto:martirosian.tigr@gmail.com)
